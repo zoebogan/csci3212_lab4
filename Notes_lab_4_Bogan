@@ -1,0 +1,10 @@
+For Solution997.java the time and space complexity are O(n) because both iterate through
+the entire list of people and do a comparison for each index in the array.
+
+For Solution112BFS the time and space complexity are O(n), where n is the number of nodes in a binary tree. Recursively visiting each node in the tree results in this complexity.
+
+For Solution226 the time and space complexity are O(n), as n is the number nodes in the tree. Recursively there are n iterations to each node and n swaps within each subtree.
+
+For Solution100 the time and space complexity are O(n), where n is the number nodes and each node is visited one in both trees. However the best case of space complexity is O(log n), this is when the tree is balanced.
+
+For Solution112DFS the time and space complexity are O(n), where n is the number of nodes in the binary tree. Each node is visited once in the n sized tree. 
