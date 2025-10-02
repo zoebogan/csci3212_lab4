@@ -8,3 +8,15 @@ For Solution226 the time and space complexity are O(n), as n is the number nodes
 For Solution100 the time and space complexity are O(n), where n is the number nodes and each node is visited one in both trees. However the best case of space complexity is O(log n), this is when the tree is balanced.
 
 For Solution112DFS the time and space complexity are O(n), where n is the number of nodes in the binary tree. Each node is visited once in the n sized tree. 
+
+Brute Force Approach: Using a brute force solution like iterating through all the nodes in a graph is one way to search in a graph. The brute force solution has a time and 
+space complexity of O(n) as all nodes are visited within a graph. 
+
+Efficient Solution: Utilizing a search technique like BFS or DFS to iterate through a graph is a more efficient solution. It ensures that each node and edge is only visited
+once.
+
+Comparative Analysis: Using a search technique, or the efficient solution, is best in terms of complexity because it ensures each vertex and edge is only visited once. A
+brute force solution in the best case only visits each vertex and edge once, however it is more likely to visited the same vertex and edge more than once. 
+
+Reflection: This was an interesting lab because I could clearly see the difference between a BFS and DFS solution. Both look to be like the most efficient solution, however
+I am curious if one is better than the other in terms of complexity. As well the lab helped me understand when to use a BFS and DFS in order to efficient solve a problem.
